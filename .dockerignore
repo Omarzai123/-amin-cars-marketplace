@@ -1,0 +1,9 @@
+target/
+.git/
+.github/
+.vscode/
+.idea/
+.gitignore
+*.iml
+.DS_Store
+npm-debug.log*

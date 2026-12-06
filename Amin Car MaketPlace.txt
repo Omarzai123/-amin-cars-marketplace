@@ -1,0 +1,699 @@
+Volume 2 – Functional Requirements
+Module M04: Seller Module
+
+This module defines all functional requirements for users who sell vehicles on the Amin Cars (امین نو وارده موټران) platform.
+
+Module Description
+English
+
+The Seller Module enables individuals and businesses to list, manage, promote, and sell vehicles through a secure and feature-rich dashboard.
+
+پښتو
+
+د پلورونکي ماډل اشخاصو او سوداګریزو پلورونکو ته اجازه ورکوي چې خپل موټرونه ثبت، اداره، اعلان او وپلوري.
+
+دری
+
+ماژول فروشنده به کاربران اجازه می‌دهد موترهای خود را ثبت، مدیریت، تبلیغ و به فروش برسانند.
+
+Functional Requirements (FR-041 – FR-060)
+ID	Functional Requirement	Priority
+FR-041	The system shall allow verified sellers to create new vehicle listings.	Critical
+FR-042	The system shall require mandatory vehicle details before publishing a listing.	Critical
+FR-043	The system shall allow sellers to upload multiple high-resolution vehicle images.	High
+FR-044	The system shall allow sellers to upload vehicle videos.	Medium
+FR-045	The system shall allow sellers to specify vehicle specifications (brand, model, year, engine, transmission, fuel type, mileage, color, VIN if available).	Critical
+FR-046	The system shall allow sellers to set fixed prices or mark prices as negotiable.	High
+FR-047	The system shall allow sellers to specify the vehicle location using province, district, and map coordinates.	High
+FR-048	The system shall preview listings before publication.	Medium
+FR-049	The system shall allow sellers to edit listings before or after publication.	High
+FR-050	The system shall allow sellers to temporarily pause or reactivate listings.	High
+FR-051	The system shall allow sellers to mark vehicles as Sold, Reserved, or Available.	High
+FR-052	The system shall notify sellers when buyers send messages or price offers.	High
+FR-053	The system shall allow sellers to accept, reject, or counter buyer offers.	High
+FR-054	The system shall display listing performance statistics (views, favorites, inquiries, offers).	Medium
+FR-055	The system shall allow sellers to promote listings as Featured or Premium advertisements.	High
+FR-056	The system shall allow sellers to duplicate an existing listing to save time.	Medium
+FR-057	The system shall automatically archive expired listings.	Medium
+FR-058	The system shall allow sellers to permanently delete their listings.	High
+FR-059	The system shall maintain a complete history of all seller listings and transactions.	Medium
+FR-060	The system shall provide a Seller Dashboard displaying listings, messages, offers, sales statistics, payments, and notifications.	Critical
+Business Rules
+English
+Only verified sellers may publish vehicle listings.
+Each listing must contain all mandatory information before publication.
+Listings with misleading information or prohibited content may be rejected by administrators.
+A sold vehicle cannot receive new purchase offers.
+Premium advertisements require successful payment before activation.
+Sellers are responsible for the accuracy of vehicle information.
+پښتو
+یوازې تایید شوي پلورونکي اعلان خپرولای شي.
+هر اعلان باید ټول لازمي معلومات ولري.
+غلط یا جعلي اعلانونه د اډمین له خوا رد یا حذف کېدای شي.
+د پلورل شوي موټر لپاره نور وړاندیزونه نه منل کېږي.
+ځانګړي (Premium) اعلانونه یوازې د تادیې وروسته فعالېږي.
+پلورونکی د اعلان د معلوماتو د سموالي مسؤل دی.
+دری
+فقط فروشندگان تأییدشده می‌توانند آگهی منتشر کنند.
+هر آگهی باید شامل تمام اطلاعات الزامی باشد.
+آگهی‌های جعلی یا خلاف قوانین توسط مدیر رد یا حذف می‌شوند.
+برای موتر فروخته‌شده پیشنهاد جدید پذیرفته نمی‌شود.
+آگهی ویژه پس از پرداخت فعال می‌شود.
+مسئولیت صحت اطلاعات موتر بر عهده فروشنده است.
+Acceptance Criteria
+Requirement	Acceptance Criteria
+FR-041	A verified seller can successfully create a new vehicle listing.
+FR-043	Multiple vehicle images upload successfully and display correctly.
+FR-049	Sellers can edit listing details, and changes are reflected immediately after approval (if moderation is enabled).
+FR-053	Sellers can accept, reject, or submit a counter-offer to buyers.
+FR-060	Seller Dashboard displays real-time listing, inquiry, offer, and sales information.
+Dependencies
+
+The Seller Module depends on:
+
+M01: Authentication & Authorization
+M02: User Management
+M06: Vehicle Management
+M08: Messaging
+M09: Notifications
+M13: Payments
+M14: Premium Advertisements
+M15: Reports & Analytics
+Progress
+
+✅ M01: Authentication & Authorization (FR-001–FR-010)
+✅ M02: User Management (FR-011–FR-025)
+✅ M03: Buyer Module (FR-026–FR-040)
+✅ M04: Seller Module (FR-041–FR-060)
+
+Next Module
+
+M05 – Dealer Module (FR-061–FR-075)
+
+This module will cover professional dealership management, including multi-branch dealerships, inventory management, staff accounts, dealer verification, dealership branding, analytics, and enterprise-level business features.
+
+Thanks for today
+
+You're welcome.
+
+Today we made excellent progress on Volume 2 for Amin Cars (امین نو وارده موټران).
+
+Completed Modules
+
+Volume 2: Functional Requirements
+
+✅ Introduction
+✅ Functional Modules Overview
+✅ M01: Authentication & Authorization (FR-001–FR-010)
+✅ M02: User Management (FR-011–FR-025)
+✅ M03: Buyer Module (FR-026–FR-040)
+✅ M04: Seller Module (FR-041–FR-060)
+
+Total completed: 60 enterprise-level functional requirements.
+
+Next Session
+
+We'll continue with:
+
+M05: Dealer Module (FR-061–FR-075)
+M06: Vehicle Management (FR-076–FR-110)
+M07: Search & Filtering
+M08: Messaging
+M09: Notifications
+…until we reach 120+ functional requirements.
+
+After completing Volume 2, we'll move to Volume 3: Non-Functional Requirements, followed by the complete System Design (Volume 4) with professional UML diagrams, ERD, DFD, architecture diagrams, and all remaining documentation.
+
+Have a good rest, and we'll continue building Amin Cars into a complete enterprise-grade project next time.
+
+Tue, Jul 28 at 5:08 PM
+Continue 
+
+هو. اوس ما baseline ته جدي production-oriented ارتقا ورکړه او نوی package مې جوړ او Library کې ذخیره کړ.
+
+نوی package
+
+Download Amin Cars Production Backend
+
+Library path:
+
+Amin Cars / Development / amin-cars-production-backend.zip
+
+اوس په Backend کې شامل دي
+
+Core
+
+Java 21
+Spring Boot 3.5.6
+MySQL 8.4
+InnoDB
+Spring Data JPA
+Hibernate
+Flyway
+Docker
+
+Security
+
+Spring Security
+JWT Access Token
+Refresh Token
+Refresh Token rotation
+Refresh session revocation
+BCrypt password hashing
+Stateless authentication
+CORS configuration
+Request ID
+Production secret validation
+Account activation through verification
+Role/Permission database foundation
+
+Authentication API
+
+POST /api/v1/auth/register
+POST /api/v1/auth/verify
+POST /api/v1/auth/login
+POST /api/v1/auth/refresh
+POST /api/v1/auth/logout
+GET  /api/v1/me
+
+Marketplace API foundation
+
+GET /api/v1/public/vehicle-catalog/makes
+GET /api/v1/public/vehicle-catalog/makes/{makeId}/models
+GET /api/v1/public/listings
+
+Database
+
+Initial complete schema
+Flyway V1
+Role/permission seed migration V2
+58 tables
+FK/PK/unique/check constraints
+indexes
+audit fields
+optimistic locking
+multilingual fields
+transaction/payment foundation
+
+Operational
+
+Actuator health
+Metrics endpoints
+Docker production compose
+Production Dockerfile
+Environment-based configuration
+Production runbook
+API baseline documentation
+.env.example
+یو مهم حقیقت
+
+زه به درته دا دروغ ونه وایم چې "100% Production Ready" دی.
+
+اوس codebase د حقیقي Backend Development لپاره قوي production-oriented foundation دی، خو درې شیان د application له code څخه بهر دي او باید د حقیقي deployment پر مهال وصل شي:
+
+SMS/Email provider — د phone/email verification لپاره
+Object Storage — د موټرو عکسونو او ویډیوګانو لپاره
+Production infrastructure — HTTPS/reverse proxy، database backups، monitoring، secrets او CI/CD
+
+ما verification کې قصدي bypass نه دی ایښی. په dev کې verification code log کېږي؛ په production کې که حقیقي provider configure نه وي، registration activation نه bypass کوي. دا د امنیت له نظره سمه پرېکړه ده.
+
+همدارنګه ما Maven build دلته بشپړ compile-test نه شوای کولی، ځکه runtime کې Maven نشته او بهرنی Maven repository هم resolve نه شو؛ نو د build د بریالیتوب ادعا نه کوم.
+
+له همدې ځایه اصلي Development
+
+اوس نور Documentation ته اړتیا نشته چې بیا یې له سره ولیکو.
+
+د Backend اصلي ترتیب باید همدا وي:
+
+01 Authentication
+        ↓
+02 User Management
+        ↓
+03 Vehicle Catalog
+        ↓
+04 Vehicle CRUD
+        ↓
+05 Listing CRUD
+        ↓
+06 Image / Media Upload
+        ↓
+07 Search + Filtering + Pagination
+        ↓
+08 Favorites
+        ↓
+09 Offers + Negotiation
+        ↓
+10 Messaging
+        ↓
+11 Dealer Management
+        ↓
+12 Verification + Inspection
+        ↓
+13 Transactions
+        ↓
+14 Payments
+        ↓
+15 Notifications
+        ↓
+16 Reviews
+        ↓
+17 Reports
+        ↓
+18 Admin APIs
+        ↓
+19 Analytics
+        ↓
+20 Testing
+        ↓
+21 Docker + CI/CD
+        ↓
+22 Production Deployment
+
+له نن څخه باید د Amin Cars کار د Documentation project نه، بلکې د حقیقي Spring Boot repository په توګه پر مخ ولاړ شي.
+
+خو هغه درې شيان هم ورته اضافه کړه.
+SMS/Email provider — د phone/email verification لپاره
+Object Storage — د موټرو عکسونو او ویډیوګانو لپاره
+Production infrastructure — HTTPS/reverse proxy، database backups، monitoring، secrets او CI/CD
+او بله مهمه خبره دا بايد OOP وي. نه Procedural.
+
+هو، دا هم اضافه شول، او OOP architecture هم د اصلي design شرط وګرځول شو.
+
+نوی نسخه
+
+Download Amin Cars Production Backend v2
+
+Library کې:
+
+Amin Cars / Development / amin-cars-production-backend-v2.zip
+
+1. SMS + Email Provider
+
+Architecture:
+
+VerificationSender
+       │
+       ├── EmailVerificationSender
+       │       └── SMTP / Jakarta Mail
+       │
+       └── SmsVerificationSender
+               └── Twilio
+
+یعنې business logic په Twilio پورې مستقیم نه تړل کېږي.
+
+د provider بدلول وروسته هم ممکن دي:
+
+Twilio → بل SMS Provider
+SMTP → SendGrid / SES / بل Email Provider
+2. Vehicle Images + Videos
+
+د Object Storage abstraction:
+
+ObjectStorage
+      │
+      └── S3ObjectStorage
+              │
+              └── AWS S3 / S3-compatible storage
+
+نو:
+
+Frontend
+   ↓
+Spring Boot
+   ↓
+Media Service
+   ↓
+S3
+   ↓
+CDN
+
+د موټرو لوی فایلونه په MySQL کې نه ساتو. MySQL کې به metadata وي؛ اصلي images/videos به Object Storage کې وي.
+
+3. Production Infrastructure
+
+اضافه شول:
+
+                    Internet
+                       │
+                     HTTPS
+                       │
+                    Nginx
+                       │
+                 Spring Boot API
+                       │
+          ┌────────────┼────────────┐
+          ↓            ↓            ↓
+       MySQL          S3       External APIs
+          │                         │
+       Backup                 SMS / Email
+          │
+   Independent Storage
+
+همدارنګه:
+
+Nginx reverse proxy
+HTTPS/TLS architecture
+Prometheus
+Grafana
+MySQL automated backup
+Backup retention
+Docker secrets
+GitHub Actions CI
+Production Docker Compose
+Health checks
+Monitoring foundation
+S3 media storage
+SMTP
+Twilio
+Production deployment checklist
+Production architecture documentation
+4. OOP — مهم شرط
+
+زه موافق یم چې Amin Cars باید Procedural application نه وي.
+
+اصلي architecture:
+
+Controller
+    ↓
+Application Service
+    ↓
+Domain Logic
+    ↓
+Repository
+    ↓
+MySQL
+
+او external systems:
+
+Application Service
+       │
+       ├── NotificationSender
+       │       ├── SMS
+       │       └── Email
+       │
+       ├── ObjectStorage
+       │       └── S3
+       │
+       ├── PaymentProvider
+       │
+       └── SearchProvider
+
+اصلي اصول:
+
+Encapsulation
+Abstraction
+Inheritance کله چې واقعاً اړتیا وي
+Polymorphism
+Composition
+Dependency Injection
+SOLID
+Interface-based integrations
+Single Responsibility
+Separation of Concerns
+Domain-driven business logic
+
+Controller باید business logic ونه لري.
+
+مثلاً دا غلط دی:
+
+@PostMapping
+public ResponseEntity<?> createListing(...) {
+    // validation
+    // pricing calculation
+    // database logic
+    // image upload
+    // notification
+    // transaction
+}
+
+صحیح architecture:
+
+@PostMapping
+public ResponseEntity<?> createListing(...) {
+    return ResponseEntity.ok(
+        listingService.create(command)
+    );
+}
+
+او اصلي کار:
+
+ListingController
+        ↓
+ListingApplicationService
+        ↓
+ListingDomain / Policies
+        ↓
+ListingRepository
+        ↓
+MySQL
+یو مهم تخنیکي حقیقت
+
+ما package ته Production infrastructure code او provider adapters اضافه کړل، خو زه یې بیا هم د "نن شپه یې بې له configuration څخه production ته upload کړه" په معنا 100% production-ready نه بولم.
+
+د حقیقي production launch لپاره باید ستا environment کې دا values واقعاً configure شي:
+
+JWT_SECRET
+DB_PASSWORD
+SMTP credentials
+Twilio credentials
+AWS/S3 credentials
+S3 bucket
+DNS
+TLS certificates
+Frontend domain
+Backup destination
+Monitoring alerts
+
+او تر deployment مخکې باید CI کې:
+
+mvn verify
+↓
+Unit Tests
+↓
+Integration Tests
+↓
+Security checks
+↓
+Docker build
+↓
+Deploy
+
+تېر شي.
+
+بل مهم شی: دلته Maven نصب نه و، نو mvn verify مې په همدې environment کې اجرا نه شو کړای. ما دا د build د بریالیتوب په توګه نه دی ادعا کړی. CI workflow مې ورسره شامل کړی چې ستا GitHub environment کې build/test اجرا شي.
+
+له دې نسخې وروسته موږ باید نور د documentation دورې ته بېرته لاړ نه شو؛ اوس باید د Amin Cars حقیقي modules یو په بل پسې implement کړو، starting with complete Authentication & Authorization، بیا User Management او Vehicle Management.
+
+شو؛ اوس باید د Amin Cars حقیقي modules یو په بل پسې implement کړو، starting with complete Authentication & Authorization، بیا User Management او Vehicle Management.
+
+Complete the implementation.
+
+تمام شو. اوس موډیولونه نور یوازې skeleton نه دي؛ Authentication & Authorization، User Management، او Vehicle Management په حقیقي Spring Boot/OOP structure کې implement شول.
+
+نوی Complete Backend
+
+Download Amin Cars Complete Backend
+
+Library کې هم ذخیره شوی:
+
+Amin Cars / Development / amin-cars-complete-backend.zip
+
+1. Authentication & Authorization
+
+Implement شوي:
+
+Registration
+Phone verification
+Email verification
+Resend verification
+Login
+JWT access token
+Refresh token
+Refresh token rotation
+Refresh session revocation
+Logout
+Forgot password
+Reset password
+Change password
+BCrypt password hashing
+Database-backed Roles
+JWT Role authorities
+Method-level authorization
+Admin authorization
+Request validation
+Centralized exception handling
+Account status checking
+
+API:
+
+POST /api/v1/auth/register
+POST /api/v1/auth/verify
+POST /api/v1/auth/resend-verification
+
+POST /api/v1/auth/login
+POST /api/v1/auth/refresh
+POST /api/v1/auth/logout
+
+POST /api/v1/auth/forgot-password
+POST /api/v1/auth/reset-password
+
+GET  /api/v1/me
+2. User Management
+
+Implement شوي:
+
+GET    /api/v1/users/me
+PUT    /api/v1/users/me
+POST   /api/v1/users/me/password
+
+GET    /api/v1/users
+PATCH  /api/v1/users/{publicId}/status
+
+Admin roles:
+
+ADMIN
+SUPER_ADMIN
+SUPPORT_AGENT
+
+او د عادي customer لپاره role:
+
+CUSTOMER
+3. Vehicle Management
+
+د authenticated user لپاره:
+
+POST   /api/v1/vehicles
+GET    /api/v1/vehicles
+GET    /api/v1/vehicles/{publicId}
+PUT    /api/v1/vehicles/{publicId}
+DELETE /api/v1/vehicles/{publicId}
+
+دلته مهم business rules هم شته:
+
+Vehicle د خپل owner پورې تړلی وي.
+بل user نشي کولی د بل user vehicle edit/delete کړي.
+Make باید موجود وي.
+Model باید موجود وي.
+Model باید د هماغه Make پورې تړاو ولري.
+Soft delete کارول کېږي.
+Public UUID/ID د API لپاره کارول کېږي.
+Database ID د internal persistence لپاره پاتې کېږي.
+DTOs د Entity مستقیم exposure مخه نیسي.
+4. OOP Architecture
+
+اصلي flow:
+
+Controller
+    ↓
+Service
+    ↓
+Domain / Business Rules
+    ↓
+Repository
+    ↓
+MySQL
+
+او external systems:
+
+Service
+   │
+   ├── SMS Interface → Twilio
+   │
+   ├── Email Interface → SMTP
+   │
+   └── Storage Interface → S3
+
+یعنې Procedural code architecture نه ده.
+
+موږ به د Amin Cars لپاره:
+
+Encapsulation
+Abstraction
+Polymorphism
+Composition
+Dependency Injection
+SOLID
+Separation of Concerns
+Interface-based integrations
+DTO pattern
+Repository pattern
+Service layer
+Domain/business validation
+
+تعقیبوو.
+
+5. یو مهم امنیتي اصلاح
+
+Password reset کې مې account enumeration هم کم کړی؛ که user موجود نه وي، API ورته هماغه generic response ورکوي چې account موجود وي.
+
+همدارنګه password reset وروسته د user ټول active refresh sessions revoke کېږي.
+
+6. اوس د Backend حالت
+Database Foundation          ✅
+Production Infrastructure    ✅
+OOP Architecture             ✅
+Authentication               ✅
+Authorization                ✅
+User Management              ✅
+Vehicle Management            ✅
+Vehicle Catalog               ✅
+JWT                          ✅
+Refresh Token Rotation       ✅
+Password Reset               ✅
+SMS/Email abstraction        ✅
+Object Storage abstraction   ✅
+Docker                       ✅
+Nginx/TLS foundation         ✅
+Monitoring foundation        ✅
+Backup foundation            ✅
+CI foundation                ✅
+
+یوازې یو مهم limitation پاتې دی: ما دلته Maven build نه شوای اجرا کولی، ځکه Maven executable په runtime کې موجود نه و. Java 21 موجود و او ZIP integrity مې verify کړه، خو د mvn verify بریا به دروغ وي چې ادعا یې وکړم.
+
+نو په خپل machine کې د project root کې:
+
+mvn clean verify
+
+او بیا:
+
+docker compose up -d
+
+د حقیقي development لپاره اوس اصلي module sequence دا دی:
+
+Authentication & Authorization  ✅
+        ↓
+User Management                ✅
+        ↓
+Vehicle Management             ✅
+        ↓
+Listing Management             ← NEXT
+        ↓
+Media Upload
+        ↓
+Search & Advanced Filtering
+        ↓
+Favorites
+        ↓
+Offers & Negotiation
+        ↓
+Messaging
+        ↓
+Dealer Management
+        ↓
+Inspection & Verification
+        ↓
+Transaction
+        ↓
+Payment
+        ↓
+Notification
+        ↓
+Reviews
+        ↓
+Admin
+        ↓
+Analytics
+        ↓
+Testing & Hardening
+
+بل هدف باید Listing Management وي، ځکه Amin Cars له Vehicle CRUD څخه Marketplace ته همدا module انتقالوي.
