@@ -1,0 +1,117 @@
+{
+  "app": { "name": "امین کار", "tagline": "د افغانستان د موټرو بازار" },
+  "common": {
+    "loading": "په حال کې بار کیږي…",
+    "retry": "بیا هڅه",
+    "save": "ثبت",
+    "cancel": "لغوه",
+    "delete": "ړنګول",
+    "edit": "سمون",
+    "confirm": "تأیید",
+    "close": "بندول",
+    "back": "شاته",
+    "search": "لټون",
+    "clear": "پاکول",
+    "apply": "پلي کول",
+    "viewAll": "ټول وګورئ",
+    "language": "ژبه"
+  },
+  "nav": {
+    "home": "کور",
+    "listings": "اعلانونه",
+    "myListings": "زما اعلانونه",
+    "saved": "خوندي شوي",
+    "messages": "پیغامونه",
+    "profile": "پروفایل",
+    "login": "ننوتل",
+    "register": "نوملیکنه",
+    "logout": "وتل"
+  },
+  "home": {
+    "heroTitle": "په افغانستان کې موټرونه واخلی، وپلورئ او بدل کړئ",
+    "heroSubtitle": "په هر ولایت کې د باوري پلورونکو څخه زرګونه تایید شوي اعلانونه.",
+    "browseListings": "اعلانونه وګورئ",
+    "featured": "ځانګړي موټرونه",
+    "latest": "وروستي اعلانونه"
+  },
+  "listings": {
+    "heading": "د موټرو اعلانونه",
+    "filters": "فلټرونه",
+    "make": "جوړوونکی",
+    "model": "ماډل",
+    "fuelType": "د سون توکی",
+    "transmission": "ټرانسمیشن",
+    "color": "رنګ",
+    "minYear": "لږ کال",
+    "maxYear": "ډېر کال",
+    "minPrice": "لږ قیمت",
+    "maxPrice": "ډېر قیمت",
+    "province": "ولایت",
+    "sort": "ترتیب",
+    "empty": "ستاسو د لټون سره سم موټر نشته.",
+    "results": "{{count}} پایلې"
+  },
+  "detail": {
+    "price": "قیمت",
+    "negotiable": "د خبرو وړ",
+    "fixed": "ثابت قیمت",
+    "specifications": "مشخصات",
+    "description": "تشریح",
+    "location": "ځای",
+    "seller": "پلورونکی",
+    "contactSeller": "د پلورونکي سره اړیکه",
+    "year": "کال",
+    "engine": "انجن",
+    "mileage": "مېل",
+    "vin": "VIN",
+    "verified": "تایید شوی سوداګر"
+  },
+  "auth": {
+    "loginTitle": "ننوتل",
+    "registerTitle": "حساب جوړ کړئ",
+    "email": "ایمیل",
+    "password": "پټنوم",
+    "fullName": "بشپړ نوم",
+    "phone": "ټیلیفون",
+    "loginSubmit": "ننوتل",
+    "registerSubmit": "نوملیکنه",
+    "noAccount": "حساب نلرئ؟",
+    "hasAccount": " دمخه حساب لرئ؟"
+  },
+  "profile": {
+    "heading": "زما پروفایل",
+    "status": "د حساب حالت",
+    "update": "پروفایل تازه کړئ"
+  },
+  "myListings": {
+    "heading": "زما اعلانونه",
+    "empty": "تاسو تر اوسه اعلان نه لرئ.",
+    "status": "حالت"
+  },
+  "saved": {
+    "heading": "خوندي شوي موټرونه",
+    "empty": "تاسو خوندي شوي موټرونه نه لرئ."
+  },
+  "messages": {
+    "heading": "پیغامونه",
+    "empty": "تر اوسه خبرې اترې نشته.",
+    "placeholder": "پیغام ولیکئ…",
+    "send": "لیږل"
+  },
+  "errors": {
+    "generic": "ستونزه رامنځته شوه. مهرباني وکړئ بیا هڅه وکړئ.",
+    "unauthorized": "د دوام لپاره باید ننوتل شي.",
+    "forbidden": "تاسو اجازه نلرئ دا کار ترسره کړئ.",
+    "notFound": "غوښتل شوی شی ونه موندل شو.",
+    "rateLimited": "ډېرې غوښتنې. مهرباني وکړئ یو څه وروسته بیا هڅه وکړئ.",
+    "server": "سرور تېروتنه ورکړه. مهرباني وکړئ وروسته بیا هڅه وکړئ.",
+    "network": "سرور ته رسېدلای نشي. خپله اړیکه چیک کړئ."
+  },
+  "validation": {
+    "emailRequired": "ایمیل اړین دی.",
+    "emailInvalid": "سم ایمیل پته دننه کړئ.",
+    "passwordRequired": "پټنوم اړین دی.",
+    "fullNameRequired": "بشپړ نوم اړین دی.",
+    "titleRequired": "سرلیک اړین دی."
+  }
+}

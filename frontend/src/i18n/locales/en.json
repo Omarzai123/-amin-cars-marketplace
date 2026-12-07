@@ -1,0 +1,117 @@
+{
+  "app": { "name": "Amin Cars", "tagline": "Afghanistan Vehicle Marketplace" },
+  "common": {
+    "loading": "Loading…",
+    "retry": "Retry",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "confirm": "Confirm",
+    "close": "Close",
+    "back": "Back",
+    "search": "Search",
+    "clear": "Clear",
+    "apply": "Apply",
+    "viewAll": "View all",
+    "language": "Language"
+  },
+  "nav": {
+    "home": "Home",
+    "listings": "Listings",
+    "myListings": "My Listings",
+    "saved": "Saved",
+    "messages": "Messages",
+    "profile": "Profile",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "home": {
+    "heroTitle": "Buy, sell and exchange vehicles across Afghanistan",
+    "heroSubtitle": "Thousands of verified listings from trusted sellers in every province.",
+    "browseListings": "Browse Listings",
+    "featured": "Featured Vehicles",
+    "latest": "Latest Listings"
+  },
+  "listings": {
+    "heading": "Vehicle Listings",
+    "filters": "Filters",
+    "make": "Make",
+    "model": "Model",
+    "fuelType": "Fuel Type",
+    "transmission": "Transmission",
+    "color": "Color",
+    "minYear": "Min Year",
+    "maxYear": "Max Year",
+    "minPrice": "Min Price",
+    "maxPrice": "Max Price",
+    "province": "Province",
+    "sort": "Sort",
+    "empty": "No vehicles match your search.",
+    "results": "{{count}} results"
+  },
+  "detail": {
+    "price": "Price",
+    "negotiable": "Negotiable",
+    "fixed": "Fixed price",
+    "specifications": "Specifications",
+    "description": "Description",
+    "location": "Location",
+    "seller": "Seller",
+    "contactSeller": "Contact Seller",
+    "year": "Year",
+    "engine": "Engine",
+    "mileage": "Mileage",
+    "vin": "VIN",
+    "verified": "Verified dealer"
+  },
+  "auth": {
+    "loginTitle": "Login",
+    "registerTitle": "Create Account",
+    "email": "Email",
+    "password": "Password",
+    "fullName": "Full Name",
+    "phone": "Phone",
+    "loginSubmit": "Login",
+    "registerSubmit": "Register",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?"
+  },
+  "profile": {
+    "heading": "My Profile",
+    "status": "Account Status",
+    "update": "Update Profile"
+  },
+  "myListings": {
+    "heading": "My Listings",
+    "empty": "You have no listings yet.",
+    "status": "Status"
+  },
+  "saved": {
+    "heading": "Saved Vehicles",
+    "empty": "You have no saved vehicles."
+  },
+  "messages": {
+    "heading": "Messages",
+    "empty": "No conversations yet.",
+    "placeholder": "Type a message…",
+    "send": "Send"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "unauthorized": "You need to log in to continue.",
+    "forbidden": "You are not allowed to perform this action.",
+    "notFound": "The requested resource was not found.",
+    "rateLimited": "Too many requests. Please wait a moment and try again.",
+    "server": "The server encountered an error. Please try again later.",
+    "network": "Cannot reach the server. Check your connection."
+  },
+  "validation": {
+    "emailRequired": "Email is required.",
+    "emailInvalid": "Enter a valid email address.",
+    "passwordRequired": "Password is required.",
+    "fullNameRequired": "Full name is required.",
+    "titleRequired": "Title is required."
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "app": { "name": "امین کار", "tagline": "بازار موترهای افغانستان" },
+  "common": {
+    "loading": "در حال بارگذاری…",
+    "retry": "تلاش دوباره",
+    "save": "ذخیره",
+    "cancel": "لغو",
+    "delete": "حذف",
+    "edit": "ویرایش",
+    "confirm": "تأیید",
+    "close": "بستن",
+    "back": "بازگشت",
+    "search": "جستجو",
+    "clear": "پاک کردن",
+    "apply": "اعمال",
+    "viewAll": "مشاهده همه",
+    "language": "زبان"
+  },
+  "nav": {
+    "home": "خانه",
+    "listings": "آگهی‌ها",
+    "myListings": "آگهی‌های من",
+    "saved": "ذخیره‌شده",
+    "messages": "پیام‌ها",
+    "profile": "پروفایل",
+    "login": "ورود",
+    "register": "ثبت‌نام",
+    "logout": "خروج"
+  },
+  "home": {
+    "heroTitle": "خرید، فروش و معاوضه موتر در سراسر افغانستان",
+    "heroSubtitle": "هزاران آگهی تأییدشده از فروشندگان معتبر در هر ولایت.",
+    "browseListings": "مرور آگهی‌ها",
+    "featured": "موترهای ویژه",
+    "latest": "آخرین آگهی‌ها"
+  },
+  "listings": {
+    "heading": "آگهی‌های موتر",
+    "filters": "فیلترها",
+    "make": "سازنده",
+    "model": "مدل",
+    "fuelType": "نوع سوخت",
+    "transmission": "گیربکس",
+    "color": "رنگ",
+    "minYear": "کم‌ترین سال",
+    "maxYear": "بیش‌ترین سال",
+    "minPrice": "کم‌ترین قیمت",
+    "maxPrice": "بیش‌ترین قیمت",
+    "province": "ولایت",
+    "sort": "ترتیب",
+    "empty": "موتری با جستجوی شما مطابقت ندارد.",
+    "results": "{{count}} نتیجه"
+  },
+  "detail": {
+    "price": "قیمت",
+    "negotiable": "قابل مذاکره",
+    "fixed": "قیمت ثابت",
+    "specifications": "مشخصات",
+    "description": "توضیحات",
+    "location": "موقعیت",
+    "seller": "فروشنده",
+    "contactSeller": "تماس با فروشنده",
+    "year": "سال",
+    "engine": "موتور",
+    "mileage": "کارکرد",
+    "vin": "VIN",
+    "verified": "فروشنده تأییدشده"
+  },
+  "auth": {
+    "loginTitle": "ورود",
+    "registerTitle": "ایجاد حساب",
+    "email": "ایمیل",
+    "password": "رمز عبور",
+    "fullName": "نام کامل",
+    "phone": "تلفن",
+    "loginSubmit": "ورود",
+    "registerSubmit": "ثبت‌نام",
+    "noAccount": "حساب ندارید؟",
+    "hasAccount": "قبلاً حساب دارید؟"
+  },
+  "profile": {
+    "heading": "پروفایل من",
+    "status": "وضعیت حساب",
+    "update": "به‌روزرسانی پروفایل"
+  },
+  "myListings": {
+    "heading": "آگهی‌های من",
+    "empty": "شما هنوز آگهی ندارید.",
+    "status": "وضعیت"
+  },
+  "saved": {
+    "heading": "موترهای ذخیره‌شده",
+    "empty": "شما موتر ذخیره‌شده ندارید."
+  },
+  "messages": {
+    "heading": "پیام‌ها",
+    "empty": "هنوز گفتگویی وجود ندارد.",
+    "placeholder": "پیام بنویسید…",
+    "send": "ارسال"
+  },
+  "errors": {
+    "generic": "مشکلی پیش آمد. لطفاً دوباره تلاش کنید.",
+    "unauthorized": "برای ادامه باید وارد شوید.",
+    "forbidden": "شما اجازه انجام این کار را ندارید.",
+    "notFound": "منبع درخواست‌شده یافت نشد.",
+    "rateLimited": "تعداد درخواست‌ها زیاد است. لطفاً کمی بعد دوباره تلاش کنید.",
+    "server": "سرور با خطا مواجه شد. لطفاً بعداً دوباره تلاش کنید.",
+    "network": "اتصال به سرور برقرار نشد. اتصال خود را بررسی کنید."
+  },
+  "validation": {
+    "emailRequired": "ایمیل الزامی است.",
+    "emailInvalid": "یک ایمیل معتبر وارد کنید.",
+    "passwordRequired": "رمز عبور الزامی است.",
+    "fullNameRequired": "نام کامل الزامی است.",
+    "titleRequired": "عنوان الزامی است."
+  }
+}

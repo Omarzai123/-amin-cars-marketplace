@@ -1,0 +1,48 @@
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/amin_cars?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&characterEncoding=utf8}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: none
+    show-sql: false
+  flyway:
+    enabled: true
+
+amincars:
+  jwt:
+    secret: ${JWT_SECRET:dev-only-change-me-use-at-least-32-chars!!}
+    access-token-ttl: 15m
+    refresh-token-ttl: 7d
+  rate-limit:
+    auth:
+      requests: 100
+      duration-minutes: 15
+    api:
+      requests: 1000
+      duration-minutes: 1
+    admin:
+      requests: 500
+      duration-minutes: 1
+  storage:
+    provider: local
+    local-directory: ./data/media
+  verification:
+    log-codes: true
+    fail-closed: false
+  security:
+    cors:
+      allowed-origins: http://localhost:3000,http://localhost:5173,http://127.0.0.1:3000,http://127.0.0.1:5173
+      allowed-methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+      allowed-headers: "*"
+      allow-credentials: true
+      max-age: 3600
+
+logging:
+  level:
+    com.amincars: DEBUG
+    org.springframework.security: INFO
+    org.springframework.web: DEBUG
